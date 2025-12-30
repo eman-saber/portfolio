@@ -1,0 +1,25 @@
+.navbar-brand{
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 30px !important;
+  color: #1581BF !important;
+}
+.nav-link{
+    color: #1581BF !important ;
+}
+.nav-link.active {
+  font-weight: 600;
+  border-bottom: 2px solid #1581BF;
+  font-weight: bold;
+}
+.navbar{
+    background-color: rgb(18, 17, 17)!important;
+}
+.navbar .iconLink{
+    text-shadow: 0 8px 10px rgba(21, 129, 191, 0.90);
+    transition: 0.3s;
+}
+.navbar .iconLink:hover{
+    transform: scale(1.5);
+}

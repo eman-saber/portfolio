@@ -1,0 +1,106 @@
+.home{
+    height: 82vh ;
+    background-color: rgb(13, 12, 12);
+}
+.home h2{
+
+  text-shadow: 0 8px 10px rgba(21, 129, 191, 0.90);
+
+}
+.home .projectBtn {
+  background-color: #1581BF !important;
+  box-shadow: 0 12px 30px rgba(21, 129, 191, 0.50);
+    transition: all 0.3s ease;
+}
+
+.home .projectBtn:hover {
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px rgba(21, 129, 191, 0.70);
+}
+
+.home .contactBtn {
+  border: 2px solid #1581BF;
+  color: #1581BF;
+  background-color: transparent;
+  box-shadow: 0 12px 30px rgba(21, 129, 191, 0.50);
+  transition: all 0.3s ease;
+}
+
+.home .contactBtn:hover {
+  background-color: #1581BF;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px rgba(21, 129, 191, 0.70);
+}
+.home .imageBorder{
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    border: #1581BF 5px solid;
+    box-shadow: 0 0 40px rgba(21, 129, 191, 0.70);
+    transition: 0.7s;
+}
+.home .imageBorder:hover{
+  scale: 1.2;
+}
+.home .profileImage{
+   border-radius: 50%; 
+}
+
+@media (max-width: 1024px) {
+  .home {
+    height: auto; 
+    padding: 2rem 1rem;
+  }
+
+  .home h2 {
+    font-size: 32px;
+  }
+
+  .home h4, .home h5, .home p {
+    font-size: 16px;
+  }
+
+  .home .imageBorder {
+    width: 250px;
+    height: 250px;
+  }
+
+  .home .btn {
+    font-size: 14px;
+    padding: 8px 12px;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .home .row {
+    flex-direction: column-reverse; 
+    text-align: center;
+  }
+
+  .home h2 {
+    font-size: 28px;
+  }
+
+  .home h4, .home h5, .home p {
+    font-size: 14px;
+  }
+
+  .home .imageBorder {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 20px auto;
+  }
+
+  .home .btn {
+    width: 70%;
+    font-size: 14px;
+    margin: 0.5rem 0;
+  }
+
+  .home .profileImage {
+    border-radius: 50%;
+  }
+}
